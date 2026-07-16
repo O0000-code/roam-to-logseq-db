@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# Migration working artifacts (never commit a user's graph or export)
+*_filegraph/
+*.roam.json
+roam_export_*.json
